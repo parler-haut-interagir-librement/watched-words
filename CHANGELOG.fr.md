@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=253a4886928cd0fe2ae1f7b9e7028a0a4b7a8366a0365c514c35c31a067381ea -->
+<!-- phil-dev source-sha256=ba8dd7891978c3b1c7e15490051984b2d85cde0acd8f794ca945b179aae59522 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/watched-words` seront consignés dans ce 
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-22
 
-La prochaine version est la 0.1.1-alpha.
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+
+## 0.1.1-alpha - 2026-12-01
 
 ### Sécurité
 
