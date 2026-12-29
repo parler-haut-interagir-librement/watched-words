@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ba8dd7891978c3b1c7e15490051984b2d85cde0acd8f794ca945b179aae59522 -->
+<!-- phil-dev source-sha256=7873f91a1128184f2a2f6ac0367d0f2e43972d84c15cbc8c464a446a2702a6af -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/watched-words` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-29
+
+### Ajouté
+
+- `Evasion::$spacedLetters`, éteint par défaut, lit les mots écrits lettre par lettre, avec des espaces ou des points
+  entre les lettres : `f u c k` et `f.u.c.k` correspondent à une entrée `fuck`. `Evasion::all()` le laisse éteint aussi.
+  Le codec ne l'écrit que s'il est activé, et lit les listes enregistrées sans lui.
 
 ## 0.1.2-alpha - 2026-12-22
 
